@@ -199,6 +199,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Access and analyze application monitoring data. Enables AI models to review error reports and performance metrics.
 
+- <img src="https://avatars.githubusercontent.com/u/291817466?s=200&v=4" height="14"/> [agent-usage-radar](https://github.com/augustfu-droid/agent-usage-radar) - Local, Zero-PII token and cost audit across 38+ AI coding agents, IDEs and AIGC studios (`npx agent-usage-radar scan`); its MCP tools let an agent check its own daily budget before it overspends.
 - <img src="https://metoro.io/static/images/logos/Metoro.svg" height="14"/> [Metoro](https://github.com/metoro-io/metoro-mcp-server) - Query and interact with kubernetes environments monitored by Metoro
 - <img src="https://raygun.com/favicon.ico" height="14"/> [Raygun](https://github.com/MindscapeHQ/mcp-server-raygun) - Raygun API V3 integration for crash reporting and real user monitoring
 - <img src="https://cdn.simpleicons.org/sentry/546E7A" height="14"/> [Sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) - Sentry.io integration for error tracking and performance monitoring
